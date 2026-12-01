@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-11-30",
+  asOf: "2026-12-01",
   calendar: {
-      "asOf": "2026-11-30 13:25 KST",
+      "asOf": "2026-12-01 18:54 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-11-29",
       "weekEnd": "2026-12-05",
@@ -29,7 +29,7 @@ window.OTHER_INDICATORS = {
               "time": "22:00",
               "event": "German CPI (MoM) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "-0.5%",
               "forecast": "-0.3%",
               "previous": "-0.2%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
@@ -41,7 +41,7 @@ window.OTHER_INDICATORS = {
               "time": "23:45",
               "event": "Chicago PMI (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "57.4",
               "forecast": "54.2",
               "previous": "55.3",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
@@ -67,7 +67,7 @@ window.OTHER_INDICATORS = {
               "impact": "★★★",
               "actual": "-",
               "forecast": "54.5",
-              "previous": "54.5",
+              "previous": "54.9",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
           },
           {
@@ -78,7 +78,7 @@ window.OTHER_INDICATORS = {
               "event": "ISM Manufacturing PMI (Nov)",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "55.2",
+              "forecast": "55.0",
               "previous": "55.5",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
           },
@@ -90,7 +90,7 @@ window.OTHER_INDICATORS = {
               "event": "ISM Manufacturing Prices (Nov)",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "71.1",
+              "forecast": "71.4",
               "previous": "75.2",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
           },
@@ -102,7 +102,7 @@ window.OTHER_INDICATORS = {
               "event": "JOLTS Job Openings (Oct)",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "7.490M",
+              "forecast": "7.440M",
               "previous": "7.523M",
               "memo": "고용 둔화 또는 과열 여부를 보는 지표입니다. 연준 정책 기대와 경기 민감 업종에 영향을 줍니다."
           },
