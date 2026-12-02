@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-01",
+  asOf: "2026-12-03",
   calendar: {
-      "asOf": "2026-12-01 18:54 KST",
+      "asOf": "2026-12-03 01:46 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-11-29",
       "weekEnd": "2026-12-05",
@@ -53,7 +53,7 @@ window.OTHER_INDICATORS = {
               "time": "19:00",
               "event": "CPI (YoY) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "3.7%",
               "forecast": "3.8%",
               "previous": "4.0%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
@@ -65,7 +65,7 @@ window.OTHER_INDICATORS = {
               "time": "23:45",
               "event": "S&P Global Manufacturing PMI (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "53.8",
               "forecast": "54.5",
               "previous": "54.9",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
@@ -77,7 +77,7 @@ window.OTHER_INDICATORS = {
               "time": "00:00",
               "event": "ISM Manufacturing PMI (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "55.4",
               "forecast": "55.0",
               "previous": "55.5",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
@@ -89,7 +89,7 @@ window.OTHER_INDICATORS = {
               "time": "00:00",
               "event": "ISM Manufacturing Prices (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "70.2",
               "forecast": "71.4",
               "previous": "75.2",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
@@ -101,9 +101,9 @@ window.OTHER_INDICATORS = {
               "time": "00:00",
               "event": "JOLTS Job Openings (Oct)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "7.739M",
               "forecast": "7.440M",
-              "previous": "7.523M",
+              "previous": "7.525M",
               "memo": "고용 둔화 또는 과열 여부를 보는 지표입니다. 연준 정책 기대와 경기 민감 업종에 영향을 줍니다."
           },
           {
@@ -113,9 +113,9 @@ window.OTHER_INDICATORS = {
               "time": "22:15",
               "event": "ADP Nonfarm Employment Change (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "76K",
               "forecast": "80K",
-              "previous": "86K",
+              "previous": "67K",
               "memo": "고용 둔화 또는 과열 여부를 보는 지표입니다. 연준 정책 기대와 경기 민감 업종에 영향을 줍니다."
           },
           {
@@ -125,8 +125,8 @@ window.OTHER_INDICATORS = {
               "time": "00:30",
               "event": "Crude Oil Inventories",
               "impact": "★★★",
-              "actual": "-",
-              "forecast": "-",
+              "actual": "3.288M",
+              "forecast": "1.000M",
               "previous": "1.109M",
               "memo": "원유 수급을 보는 에너지 지표입니다. 유가, 물가 기대, 에너지주 흐름과 함께 확인합니다."
           },
