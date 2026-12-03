@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-03",
+  asOf: "2026-12-04",
   calendar: {
-      "asOf": "2026-12-03 01:46 KST",
+      "asOf": "2026-12-04 05:58 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-11-29",
       "weekEnd": "2026-12-05",
@@ -137,9 +137,9 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "Initial Jobless Claims",
               "impact": "★★★",
-              "actual": "-",
-              "forecast": "188K",
-              "previous": "189K",
+              "actual": "181K",
+              "forecast": "192K",
+              "previous": "191K",
               "memo": "고용 둔화 또는 과열 여부를 보는 지표입니다. 연준 정책 기대와 경기 민감 업종에 영향을 줍니다."
           },
           {
@@ -149,9 +149,9 @@ window.OTHER_INDICATORS = {
               "time": "23:45",
               "event": "S&P Global Services PMI (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "53.8",
               "forecast": "54.7",
-              "previous": "54.7",
+              "previous": "56.1",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
           },
           {
@@ -161,8 +161,8 @@ window.OTHER_INDICATORS = {
               "time": "00:00",
               "event": "ISM Non-Manufacturing PMI (Nov)",
               "impact": "★★★",
-              "actual": "-",
-              "forecast": "54.5",
+              "actual": "55.8",
+              "forecast": "54.6",
               "previous": "54.5",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
           },
@@ -173,8 +173,8 @@ window.OTHER_INDICATORS = {
               "time": "00:00",
               "event": "ISM Non-Manufacturing Prices (Nov)",
               "impact": "★★★",
-              "actual": "-",
-              "forecast": "-",
+              "actual": "68.5",
+              "forecast": "70.8",
               "previous": "73.0",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
           },
