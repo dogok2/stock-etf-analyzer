@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-07",
+  asOf: "2026-12-08",
   calendar: {
-      "asOf": "2026-12-07 13:24 KST",
+      "asOf": "2026-12-08 16:05 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-06",
       "weekEnd": "2026-12-12",
@@ -17,9 +17,9 @@ window.OTHER_INDICATORS = {
               "time": "08:50",
               "event": "GDP (QoQ) (Q3)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "-0.2%",
               "forecast": "0.0%",
-              "previous": "0.4%",
+              "previous": "0.0%",
               "memo": "경제 성장률을 확인하는 핵심 지표입니다. 경기 국면과 기업 이익 기대를 함께 판단합니다."
           },
           {
@@ -29,7 +29,7 @@ window.OTHER_INDICATORS = {
               "time": "12:30",
               "event": "RBA Interest Rate Decision (Dec)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "4.85%",
               "forecast": "4.85%",
               "previous": "4.85%",
               "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
