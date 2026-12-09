@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-08",
+  asOf: "2026-12-09",
   calendar: {
-      "asOf": "2026-12-08 16:05 KST",
+      "asOf": "2026-12-09 14:39 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-06",
       "weekEnd": "2026-12-12",
@@ -41,7 +41,7 @@ window.OTHER_INDICATORS = {
               "time": "03:00",
               "event": "10-Year Note Auction",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "4.977%",
               "forecast": "-",
               "previous": "5.020%",
               "memo": "미국 국채 수요와 낙찰 금리를 확인하는 이벤트입니다. 장기금리 민감 자산과 채권 ETF에 중요합니다."
@@ -53,7 +53,7 @@ window.OTHER_INDICATORS = {
               "time": "10:00",
               "event": "RBNZ Interest Rate Decision",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "3.00%",
               "forecast": "3.00%",
               "previous": "2.75%",
               "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
@@ -90,7 +90,7 @@ window.OTHER_INDICATORS = {
               "event": "Crude Oil Inventories",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "-",
+              "forecast": "1.500M",
               "previous": "3.288M",
               "memo": "원유 수급을 보는 에너지 지표입니다. 유가, 물가 기대, 에너지주 흐름과 함께 확인합니다."
           },
