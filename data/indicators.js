@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-09",
+  asOf: "2026-12-10",
   calendar: {
-      "asOf": "2026-12-09 14:39 KST",
+      "asOf": "2026-12-10 18:30 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-06",
       "weekEnd": "2026-12-12",
@@ -65,7 +65,7 @@ window.OTHER_INDICATORS = {
               "time": "23:45",
               "event": "BoC Interest Rate Decision",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "2.75%",
               "forecast": "2.75%",
               "previous": "2.50%",
               "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
@@ -77,9 +77,9 @@ window.OTHER_INDICATORS = {
               "time": "00:00",
               "event": "Existing Home Sales (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "3.49M",
               "forecast": "3.65M",
-              "previous": "3.75M",
+              "previous": "3.72M",
               "memo": "주택 경기를 확인하는 지표입니다. 금리 부담과 소비·은행·건설 관련 심리에 영향을 줄 수 있습니다."
           },
           {
@@ -89,7 +89,7 @@ window.OTHER_INDICATORS = {
               "time": "00:30",
               "event": "Crude Oil Inventories",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "2.360M",
               "forecast": "1.500M",
               "previous": "3.288M",
               "memo": "원유 수급을 보는 에너지 지표입니다. 유가, 물가 기대, 에너지주 흐름과 함께 확인합니다."
@@ -125,7 +125,7 @@ window.OTHER_INDICATORS = {
               "time": "04:00",
               "event": "Fed Interest Rate Decision",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "4.25%",
               "forecast": "4.25%",
               "previous": "4.00%",
               "memo": "연준 정책 경로를 확인하는 이벤트입니다. 다음 FOMC 확률, 달러, 장단기 금리 방향성을 같이 봅니다."
@@ -149,7 +149,7 @@ window.OTHER_INDICATORS = {
               "time": "16:00",
               "event": "German CPI (MoM) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "-0.5%",
               "forecast": "-0.5%",
               "previous": "-0.2%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
@@ -161,7 +161,7 @@ window.OTHER_INDICATORS = {
               "time": "17:30",
               "event": "SNB Interest Rate Decision (Q4)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "0.00%",
               "forecast": "0.00%",
               "previous": "0.00%",
               "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
@@ -210,9 +210,21 @@ window.OTHER_INDICATORS = {
               "event": "Initial Jobless Claims",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "193K",
+              "forecast": "192K",
               "previous": "181K",
               "memo": "고용 둔화 또는 과열 여부를 보는 지표입니다. 연준 정책 기대와 경기 민감 업종에 영향을 줍니다."
+          },
+          {
+              "country": "CA",
+              "currency": "CAD",
+              "date": "2026-12-10",
+              "time": "23:45",
+              "event": "BoC Interest Rate Decision",
+              "impact": "★★★",
+              "actual": "-",
+              "forecast": "2.75%",
+              "previous": "2.50%",
+              "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
           },
           {
               "country": "US",
