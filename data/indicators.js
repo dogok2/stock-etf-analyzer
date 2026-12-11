@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-10",
+  asOf: "2026-12-11",
   calendar: {
-      "asOf": "2026-12-10 18:30 KST",
+      "asOf": "2026-12-11 19:53 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-06",
       "weekEnd": "2026-12-12",
@@ -173,7 +173,7 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "Core CPI (MoM) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "0.2%",
               "forecast": "0.2%",
               "previous": "0.3%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
@@ -185,7 +185,7 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "CPI (MoM) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "-0.1%",
               "forecast": "-0.1%",
               "previous": "0.4%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
@@ -197,7 +197,7 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "CPI (YoY) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "3.7%",
               "forecast": "3.7%",
               "previous": "3.7%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
@@ -209,22 +209,10 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "Initial Jobless Claims",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "193K",
               "forecast": "192K",
               "previous": "181K",
               "memo": "고용 둔화 또는 과열 여부를 보는 지표입니다. 연준 정책 기대와 경기 민감 업종에 영향을 줍니다."
-          },
-          {
-              "country": "CA",
-              "currency": "CAD",
-              "date": "2026-12-10",
-              "time": "23:45",
-              "event": "BoC Interest Rate Decision",
-              "impact": "★★★",
-              "actual": "-",
-              "forecast": "2.75%",
-              "previous": "2.50%",
-              "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
           },
           {
               "country": "US",
@@ -233,7 +221,7 @@ window.OTHER_INDICATORS = {
               "time": "03:00",
               "event": "30-Year Bond Auction",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "5.300%",
               "forecast": "-",
               "previous": "5.441%",
               "memo": "미국 국채 수요와 낙찰 금리를 확인하는 이벤트입니다. 장기금리 민감 자산과 채권 ETF에 중요합니다."
@@ -245,7 +233,7 @@ window.OTHER_INDICATORS = {
               "time": "16:00",
               "event": "GDP (MoM) (Oct)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "0.0%",
               "forecast": "0.1%",
               "previous": "0.2%",
               "memo": "경제 성장률을 확인하는 핵심 지표입니다. 경기 국면과 기업 이익 기대를 함께 판단합니다."
