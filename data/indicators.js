@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-14",
+  asOf: "2026-12-16",
   calendar: {
-      "asOf": "2026-12-14 19:55 KST",
+      "asOf": "2026-12-16 00:22 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-13",
       "weekEnd": "2026-12-19",
@@ -17,9 +17,9 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "PPI (MoM) (Nov)",
               "impact": "★★★",
-              "actual": "-",
-              "forecast": "-0.2%",
-              "previous": "0.3%",
+              "actual": "-0.1%",
+              "forecast": "-0.1%",
+              "previous": "0.1%",
               "memo": "생산자 물가 압력을 보는 지표입니다. 비용 전가와 향후 소비자물가 경로를 함께 판단합니다."
           },
           {
@@ -90,7 +90,7 @@ window.OTHER_INDICATORS = {
               "event": "Crude Oil Inventories",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "-",
+              "forecast": "-0.700M",
               "previous": "2.360M",
               "memo": "원유 수급을 보는 에너지 지표입니다. 유가, 물가 기대, 에너지주 흐름과 함께 확인합니다."
           },
@@ -181,8 +181,8 @@ window.OTHER_INDICATORS = {
           {
               "country": "JP",
               "currency": "JPY",
-              "date": "2026-12-19",
-              "time": "01:38",
+              "date": "2026-12-18",
+              "time": "12:00",
               "event": "BoJ Interest Rate Decision",
               "impact": "★★★",
               "actual": "-",
