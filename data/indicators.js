@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
   asOf: "2026-12-16",
   calendar: {
-      "asOf": "2026-12-16 00:22 KST",
+      "asOf": "2026-12-16 18:29 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-13",
       "weekEnd": "2026-12-19",
@@ -29,7 +29,7 @@ window.OTHER_INDICATORS = {
               "time": "16:00",
               "event": "CPI (YoY) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "3.6%",
               "forecast": "3.7%",
               "previous": "3.6%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
@@ -78,7 +78,7 @@ window.OTHER_INDICATORS = {
               "event": "S&P Global Services PMI (Dec)",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "54.4",
+              "forecast": "54.5",
               "previous": "53.8",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
           },
@@ -90,7 +90,7 @@ window.OTHER_INDICATORS = {
               "event": "Crude Oil Inventories",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "-0.700M",
+              "forecast": "2.100M",
               "previous": "2.360M",
               "memo": "원유 수급을 보는 에너지 지표입니다. 유가, 물가 기대, 에너지주 흐름과 함께 확인합니다."
           },
@@ -103,7 +103,7 @@ window.OTHER_INDICATORS = {
               "impact": "★★★",
               "actual": "-",
               "forecast": "3.7%",
-              "previous": "3.7%",
+              "previous": "4.0%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
           },
           {
@@ -162,7 +162,7 @@ window.OTHER_INDICATORS = {
               "event": "Philadelphia Fed Manufacturing Index (Dec)",
               "impact": "★★★",
               "actual": "-",
-              "forecast": "11.8",
+              "forecast": "12.3",
               "previous": "6.3",
               "memo": "연준 정책 경로를 확인하는 이벤트입니다. 다음 FOMC 확률, 달러, 장단기 금리 방향성을 같이 봅니다."
           },
