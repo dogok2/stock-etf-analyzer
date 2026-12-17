@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-16",
+  asOf: "2026-12-17",
   calendar: {
-      "asOf": "2026-12-16 18:29 KST",
+      "asOf": "2026-12-17 10:45 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-13",
       "weekEnd": "2026-12-19",
@@ -41,7 +41,7 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "Core Retail Sales (MoM) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "0.0%",
               "forecast": "-0.1%",
               "previous": "0.6%",
               "memo": "소비 모멘텀을 확인하는 지표입니다. 경기 방어력과 기업 실적 기대를 판단할 때 참고합니다."
@@ -53,9 +53,9 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "Retail Sales (MoM) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "0.0%",
               "forecast": "0.0%",
-              "previous": "0.2%",
+              "previous": "0.3%",
               "memo": "소비 모멘텀을 확인하는 지표입니다. 경기 방어력과 기업 실적 기대를 판단할 때 참고합니다."
           },
           {
@@ -65,7 +65,7 @@ window.OTHER_INDICATORS = {
               "time": "23:45",
               "event": "S&P Global Manufacturing PMI (Dec)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "52.2",
               "forecast": "54.0",
               "previous": "53.8",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
@@ -77,7 +77,7 @@ window.OTHER_INDICATORS = {
               "time": "23:45",
               "event": "S&P Global Services PMI (Dec)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "51.7",
               "forecast": "54.5",
               "previous": "53.8",
               "memo": "기업 체감 경기와 주문 흐름을 보는 선행 지표입니다. 50선을 기준으로 확장·위축을 함께 확인합니다."
@@ -89,7 +89,7 @@ window.OTHER_INDICATORS = {
               "time": "00:30",
               "event": "Crude Oil Inventories",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "-2.074M",
               "forecast": "2.100M",
               "previous": "2.360M",
               "memo": "원유 수급을 보는 에너지 지표입니다. 유가, 물가 기대, 에너지주 흐름과 함께 확인합니다."
