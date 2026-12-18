@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-17",
+  asOf: "2026-12-18",
   calendar: {
-      "asOf": "2026-12-17 10:45 KST",
+      "asOf": "2026-12-18 09:29 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-13",
       "weekEnd": "2026-12-19",
@@ -101,7 +101,7 @@ window.OTHER_INDICATORS = {
               "time": "19:00",
               "event": "CPI (YoY) (Nov)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "3.7%",
               "forecast": "3.7%",
               "previous": "4.0%",
               "memo": "물가 압력을 확인하는 핵심 지표입니다. 금리 기대, 환율, 성장주 할인율에 영향을 줄 수 있습니다."
@@ -113,7 +113,7 @@ window.OTHER_INDICATORS = {
               "time": "21:00",
               "event": "BoE Interest Rate Decision (Dec)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "4.00%",
               "forecast": "4.25%",
               "previous": "4.00%",
               "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
@@ -125,7 +125,7 @@ window.OTHER_INDICATORS = {
               "time": "22:15",
               "event": "Deposit Facility Rate (Dec)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "2.75%",
               "forecast": "2.75%",
               "previous": "2.50%",
               "memo": "시장 변동성이 커질 수 있는 고중요 이벤트입니다. 실제값과 예상치 차이를 중심으로 확인합니다."
@@ -137,7 +137,7 @@ window.OTHER_INDICATORS = {
               "time": "22:15",
               "event": "ECB Interest Rate Decision (Dec)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "2.90%",
               "forecast": "2.90%",
               "previous": "2.65%",
               "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
@@ -149,9 +149,9 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "Initial Jobless Claims",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "181K",
               "forecast": "195K",
-              "previous": "193K",
+              "previous": "195K",
               "memo": "고용 둔화 또는 과열 여부를 보는 지표입니다. 연준 정책 기대와 경기 민감 업종에 영향을 줍니다."
           },
           {
@@ -161,7 +161,7 @@ window.OTHER_INDICATORS = {
               "time": "22:30",
               "event": "Philadelphia Fed Manufacturing Index (Dec)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "2.3",
               "forecast": "12.3",
               "previous": "6.3",
               "memo": "연준 정책 경로를 확인하는 이벤트입니다. 다음 FOMC 확률, 달러, 장단기 금리 방향성을 같이 봅니다."
