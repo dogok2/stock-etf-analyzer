@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-18",
+  asOf: "2026-12-19",
   calendar: {
-      "asOf": "2026-12-18 09:29 KST",
+      "asOf": "2026-12-19 09:25 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-13",
       "weekEnd": "2026-12-19",
@@ -185,7 +185,7 @@ window.OTHER_INDICATORS = {
               "time": "12:00",
               "event": "BoJ Interest Rate Decision",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "1.50%",
               "forecast": "1.50%",
               "previous": "1.25%",
               "memo": "중앙은행 금리 결정입니다. 통화정책 온도와 글로벌 금리 기대를 비교할 때 중요합니다."
