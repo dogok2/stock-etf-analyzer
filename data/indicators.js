@@ -1,7 +1,7 @@
 window.OTHER_INDICATORS = {
-  asOf: "2026-12-21",
+  asOf: "2026-12-23",
   calendar: {
-      "asOf": "2026-12-21 11:26 KST",
+      "asOf": "2026-12-23 10:19 KST",
       "periodLabel": "이번 주",
       "weekStart": "2026-12-20",
       "weekEnd": "2026-12-26",
@@ -17,7 +17,7 @@ window.OTHER_INDICATORS = {
               "time": "16:00",
               "event": "GDP (QoQ) (Q3)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "0.6%",
               "forecast": "0.7%",
               "previous": "0.7%",
               "memo": "경제 성장률을 확인하는 핵심 지표입니다. 경기 국면과 기업 이익 기대를 함께 판단합니다."
@@ -29,7 +29,7 @@ window.OTHER_INDICATORS = {
               "time": "16:00",
               "event": "GDP (YoY) (Q3)",
               "impact": "★★★",
-              "actual": "-",
+              "actual": "1.8%",
               "forecast": "1.9%",
               "previous": "1.9%",
               "memo": "경제 성장률을 확인하는 핵심 지표입니다. 경기 국면과 기업 이익 기대를 함께 판단합니다."
@@ -41,9 +41,9 @@ window.OTHER_INDICATORS = {
               "time": "00:00",
               "event": "CB Consumer Confidence (Dec)",
               "impact": "★★★",
-              "actual": "-",
-              "forecast": "-",
-              "previous": "103.3",
+              "actual": "92.2",
+              "forecast": "101.6",
+              "previous": "102.4",
               "memo": "소비 모멘텀을 확인하는 지표입니다. 경기 방어력과 기업 실적 기대를 판단할 때 참고합니다."
           },
           {
